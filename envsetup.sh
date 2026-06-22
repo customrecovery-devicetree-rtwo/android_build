@@ -357,8 +357,8 @@ function printconfig()
     # Darth9
     if [ "$NOT_ORANGEFOX" != "1" ]; then
     	local DEVICE=$(cut -d'_' -f2 <<<$TARGET_PRODUCT)
-    	mkdir -p /tmp/$DEVICE
-    	export > /tmp/$DEVICE/fox_env.sh
+    	mkdir -p "$OUT/fox_env/$DEVICE"
+    	export > "$OUT/fox_env/$DEVICE/fox_env.sh"
     fi
     # Darth9
 }
